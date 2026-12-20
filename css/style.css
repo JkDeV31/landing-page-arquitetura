@@ -6,6 +6,9 @@
     --text-color: #fff;
     --text-secondary: #000;
     --text-tertiary: #5d5d5d;
+    /* Variantes com contraste AA sobre fundo branco (o --primary e o --secondary originais falham: 2.26 e 2.90) */
+    --primary-strong: #00729a;
+    --secondary-strong: #6b6e70;
   }
   
   * {
@@ -33,7 +36,9 @@
   } 
 
   #disclaimer {
-    padding: 2em;
+    padding: 2em 1.25em;
+    max-width: 100%;
+    min-width: 0;
   }
   
   #disclaimer h1 {
@@ -42,11 +47,13 @@
   }
   
   #disclaimer .about-event {
-    font-size: 2em;
+    /* Escala fluida: evita que palavras longas em caixa alta forcem overflow em telas estreitas */
+    font-size: clamp(1.5rem, 6vw, 2em);
     text-transform: uppercase;
     max-width: 350px;
     font-weight: bold;
     margin-bottom: 1em;
+    overflow-wrap: break-word;
   }
   
   #disclaimer p {
@@ -199,10 +206,6 @@
   }
   
   #address {
-    max-width: 30%;
-  }
-  
-  #address {
     max-width: 100%;
     display: flex;
     flex-direction: column;
@@ -212,7 +215,7 @@
   #address i {
     color: var(--primary);
     font-size: 4em;
-    margin-right: 0.3em 0;
+    margin-bottom: 0.15em;
   }
   
   #address-details {
@@ -263,7 +266,8 @@
   }
 
   #detail-1 h3 {
-    font-size: 1em;
+    /* Cresce de forma contínua em vez de saltar de 16px (tablet) para 48px (desktop) */
+    font-size: clamp(1.25rem, 4vw, 2.5em);
     font-weight: 700;
   }
   
@@ -295,7 +299,8 @@
   
   /* Call to Action Section */
   #cta {
-    height: 300px;
+    min-height: 300px;
+    padding: 2.5em 0;
     background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
       url("../img/hrz-6.jpg");
     background-position: center;
@@ -326,8 +331,8 @@
   /* Footer */
   #footer {
     text-align: center;
-    color: var(--secondary);
-    height: 250px;
+    color: var(--secondary-strong);
+    min-height: 250px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -335,7 +340,7 @@
   
   #footer h3 {
     font-size: 1.8em;
-    color: #00baf2;
+    color: var(--primary-strong);
     margin-bottom: 0.5em;
   }
   

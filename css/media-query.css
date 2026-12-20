@@ -3,9 +3,9 @@
 @media screen and (min-width: 768px) {
 
    #location{
-      height: 400px;
+      min-height: 400px;
       flex-direction: row;
-      padding: 0;
+      padding: 2em 1em;
    }
 
    #address {
@@ -25,6 +25,7 @@
 
    #address i {
       margin-right: 0.5em;
+      margin-bottom: 0;
    }
 
    #about-location h3 {
@@ -34,9 +35,13 @@
 
 @media screen and (min-width: 992px) {
    #event-subscription {
-      height: 85vh;
+      min-height: 85vh;
+      height: auto;
       flex-direction: row;
       justify-content: space-around;
+      align-items: center;
+      padding: 3em 2em;
+      gap: 2em;
    }
 
    #disclaimer h1 {
@@ -59,12 +64,12 @@
    }
 
    #location {
-      height: 400px;
+      min-height: 400px;
       flex-direction: row;
-      padding: 0;
+      padding: 2em 1em;
    }
 
-   #address
+   #address,
    #about-location {
       max-width: 30%;
    }
@@ -96,10 +101,6 @@
    .detail img {
       width: 50%;
       margin: 0;
-   }
-
-   #detail-1 h3 {
-      font-size: 3em;
    }
 
    #detail-3 img {
