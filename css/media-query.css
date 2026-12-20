@@ -2,25 +2,26 @@
 
 @media screen and (min-width: 768px) {
 
-   #location{
+   #location {
       min-height: 400px;
       flex-direction: row;
       padding: 2em 1em;
+      gap: 2em;
    }
 
    #address {
       width: auto;
       flex-direction: row;
       order: 2;
+      max-width: 30%;
    }
 
    #about-location {
       max-width: 30%;
    }
 
-   #about-location p {
-      display: flex;
-      line-height: 1.5em;
+   #about-location h2 {
+      margin-bottom: 1em;
    }
 
    #address i {
@@ -28,8 +29,9 @@
       margin-bottom: 0;
    }
 
-   #about-location h2 {
-      margin-bottom: 1em;
+   .benefits {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      padding: 3em 2em;
    }
 }
 
@@ -49,47 +51,17 @@
    }
 
    #subscription-form {
-      max-width: 22%;
+      max-width: 22rem;
       margin-bottom: 0;
    }
 
    .benefits {
-      width: 80%;
-      flex-direction: row;
+      width: min(80%, 72rem);
       padding: 4em;
    }
 
-   .benefit {
-      max-width: 20%;
-   }
-
-   #location {
-      min-height: 400px;
-      flex-direction: row;
-      padding: 2em 1em;
-   }
-
-   #address,
-   #about-location {
-      max-width: 30%;
-   }
-
    #address {
-      flex-direction: row;
       order: 0;
-   }
-
-   #address i {
-      margin-right: 0.5em;
-   }
-
-   #about-location h2 {
-      margin-bottom: 1em;
-   }
-
-   #about-location p {
-      line-height: 1.5em;
-      display: flex;
    }
 
    .detail {
