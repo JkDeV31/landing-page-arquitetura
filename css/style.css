@@ -16,6 +16,36 @@
     margin: 0;
     padding: 0;
   }
+
+  /* Indicador de foco unificado para navegação por teclado */
+  :focus-visible {
+    outline: 3px solid #163e50;
+    outline-offset: 3px;
+  }
+
+  /* Skip link: fora da tela até receber foco pelo teclado */
+  .skip-link {
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 10;
+    transform: translateY(-150%);
+    display: inline-block;
+    background-color: var(--text-color);
+    color: var(--primary-strong);
+    padding: 0.75em 1.25em;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .skip-link:focus {
+    transform: translateY(0);
+  }
+
+  /* Foco programático em main (destino do skip link) não precisa de contorno */
+  #conteudo:focus {
+    outline: none;
+  }
   
   /* Event form */
   #event-subscription {
@@ -103,9 +133,13 @@
   
   .form-group input,
   .form-group select {
-    padding: 6px 8px;
+    padding: 10px 8px;
     border-radius: 5px;
     border: none;
+    /* 16px evita o zoom automático de campos no iOS */
+    font-size: 1rem;
+    min-height: 44px;
+    box-sizing: border-box;
   }
 
   .form-group input:focus-visible,
@@ -119,11 +153,18 @@
     outline-offset: 3px;
   }
 
+  #subscription-form:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 4px;
+  }
+
   .btn {
     background-color: var(--primary);
     color: #102f3a;
     text-transform: uppercase;
     width: 100%;
+    box-sizing: border-box;
+    min-height: 44px;
     padding: 12px;
     border: none;
     cursor: pointer;
@@ -228,7 +269,7 @@
     order: 1;
   }
   
-  #about-location h3 {
+  #about-location h2 {
     color: var(--primary);
     font-size: 2.5em;
     margin-bottom: 0;
@@ -265,8 +306,9 @@
     font-weight: 500;
   }
 
-  #detail-1 h3 {
+  #detail-1 h2 {
     /* Cresce de forma contínua em vez de saltar de 16px (tablet) para 48px (desktop) */
+    margin-bottom: 1em;
     font-size: clamp(1.25rem, 4vw, 2.5em);
     font-weight: 700;
   }
@@ -312,7 +354,7 @@
     color: var(--text-color);
   }
   
-  #cta h3 {
+  #cta h2 {
     margin-bottom: 1.2em;
     font-size: 2em;
     font-weight: 500;
@@ -338,7 +380,7 @@
     justify-content: center;
   }
   
-  #footer h3 {
+  #footer h2 {
     font-size: 1.8em;
     color: var(--primary-strong);
     margin-bottom: 0.5em;
