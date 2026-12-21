@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jkdev31.github.io/landing-page-arquitetura/sitemap.xml
