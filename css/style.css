@@ -65,7 +65,7 @@
   /* Event form */
   #event-subscription {
     background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
-      url("../img/hrz-5.jpg");
+      url("../img/hrz-5-1200.webp");
     background-position: center;
     background-size: cover;
     height: auto;
@@ -222,7 +222,8 @@
   }
 
   .benefit .benefit-img {
-    /* O círculo acompanha a coluna: nunca fica maior que o espaço disponível */
+    /* O círculo acompanha a coluna: nunca fica maior que o espaço disponível.
+       As imagens foram geradas em 500px (2x do limite de 250px) para telas densas. */
     width: min(250px, 100%);
     aspect-ratio: 1;
     border-radius: 50%;
@@ -230,24 +231,24 @@
     background-position: center;
     margin-bottom: 1em;
   }
-  
+
   #benefit-1 {
-    background-image: url("../img/sqr-1.jpg");
+    background-image: url("../img/sqr-1-500.webp");
   }
-  
+
   #benefit-2 {
-    background-image: url("../img/sqr-2.jpg");
+    background-image: url("../img/sqr-2-500.webp");
   }
-  
+
   #benefit-3 {
-    background-image: url("../img/sqr-3.jpg");
+    background-image: url("../img/sqr-3-500.webp");
   }
   
   /* Event location */
   #location {
     height: auto;
     background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
-      url("../img/hrz-1.jpg");
+      url("../img/hrz-1-800.webp");
     background-position: center;
     background-size: cover;
     display: flex;
@@ -314,6 +315,7 @@
   
   .detail img {
     width: 100%;
+    height: auto;
     margin: 2em 0;
   }
 
@@ -361,7 +363,7 @@
     min-height: 300px;
     padding: 2.5em 0;
     background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
-      url("../img/hrz-6.jpg");
+      url("../img/hrz-6-800.webp");
     background-position: center;
     background-size: cover;
     display: flex;
